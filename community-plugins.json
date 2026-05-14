@@ -25044,5 +25044,12 @@
     "author": "OpenAgentMarket",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Run OpenAgent tasks from Obsidian Canvas through a local Codex server and Codex Desktop.",
     "repo": "openagentmarket/openagent-obsidian-plugin"
+  },
+  {
+    "id": "mermaid-maker",
+    "name": "MermaidMaker",
+    "author": "akitaroh",
+    "description": "Inline GUI editor for Mermaid diagrams. Drag nodes, click [[wikilinks]] inside them, edit visually without leaving your note.",
+    "repo": "Akitaroh/obsidian-mermaid-maker"
   }
 ]
